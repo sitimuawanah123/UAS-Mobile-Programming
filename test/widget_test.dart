@@ -30,8 +30,7 @@ void main() {
     await tester.pumpAndSettle(); 
 
     // 6. Verifikasi teks harus sama persis (Case Sensitive) dengan UI terbaru Anda
-    // Di dashboard_screen.dart judulnya adalah "TB BERKAH JAYA"
-    expect(find.text('TB BERKAH JAYA'), findsOneWidget);
+    expect(find.text('MATERIAL KITA'), findsOneWidget);
 
     // Di dashboard_screen.dart teksnya adalah "Estimasi Nilai Stok"
     expect(find.text('Estimasi Nilai Stok'), findsOneWidget);
